@@ -117,7 +117,7 @@ function setupPlanner() {
     const tables = Math.ceil(n / SEATS_PER_TABLE);
     const per = []; let left = n;
     for (let i = 0; i < tables; i++) { const s = Math.ceil(left / (tables - i)); per.push(s); left -= s; }
-    room.style.transform = `rotateX(54deg) rotateZ(-14deg) scale(${tables > 4 ? 0.72 : tables > 2 ? 0.86 : 1})`;
+    room.style.transform = `rotateX(54deg) rotateZ(-14deg) scale(${tables > 5 ? 0.5 : tables > 3 ? 0.62 : tables > 1 ? 0.85 : 1})`;
     const maxW = Math.min(room.parentElement.clientWidth * 0.82, 520);
     room.replaceChildren(...per.map((s, ti) => {
       const t = document.createElement('div'); t.className = 'plan__table';
