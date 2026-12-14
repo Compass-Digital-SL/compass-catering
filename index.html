@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Long Linen: event catering in Colombo (concept page)</title>
+<meta name="description" content="Long Linen is a fictional event caterer in Colombo, a Compass Digital portfolio concept: watch one long table set course by course, then plan your own event.">
+<link rel="canonical" href="https://compass-catering.vercel.app/">
+<meta name="theme-color" content="#1E1E1E">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://compass-catering.vercel.app/">
+<meta property="og:title" content="Long Linen: event catering in Colombo (concept)">
+<meta property="og:description" content="A Compass Digital portfolio concept: one long banquet table, seen from the ceiling, set course by course.">
+<meta property="og:image" content="https://compass-catering.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/onest-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Long Linen","url":"https://compass-catering.vercel.app/"},
+{"@type":"Organization","name":"Long Linen","url":"https://compass-catering.vercel.app/","description":"Long Linen is a fictional event catering brand, a Compass Digital portfolio concept. It is not a real business."}
+]}
+</script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script type="module" src="script.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="menuhead" id="top">
+  <div class="menuhead__card">
+    <a class="menuhead__brand" href="#hero" translate="no" aria-label="Long Linen, back to the top">Long Linen</a>
+    <p class="menuhead__sub">Event catering · Colombo</p>
+    <nav class="menuhead__nav" aria-label="Courses">
+      <button class="menuhead__toggle" type="button" aria-expanded="false" aria-controls="course-list">
+        <span class="menuhead__now">The menu</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" class="icon"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <ol class="menuhead__list" id="course-list">
+        <li><a href="#cloth" data-course="cloth">Cloth</a></li>
+        <li><a href="#settings" data-course="settings">Settings</a></li>
+        <li><a href="#starters" data-course="starters">Starters</a></li>
+        <li><a href="#mains" data-course="mains">Mains</a></li>
+        <li><a href="#dessert" data-course="dessert">Dessert</a></li>
+        <li><a href="#lights" data-course="lights">Lights down</a></li>
+        <li><a href="#tables" data-course="tables">Past tables</a></li>
+        <li class="menuhead__plan"><a href="#plan" data-course="plan">Plan an event</a></li>
+      </ol>
+      <span class="menuhead__rule" aria-hidden="true"></span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="story" id="story">
+  <div class="stage" aria-hidden="true">
+    <canvas class="stage__canvas" id="scene"></canvas>
+    <div class="napkin" id="napkin">
+      <div class="napkin__half napkin__half--top">
+        <div class="napkin__tile napkin__tile--tl"><i class="napkin__face"></i></div>
+        <div class="napkin__flap napkin__flap--tr"><i class="napkin__face"></i><i class="napkin__back"></i></div>
+      </div>
+      <div class="napkin__half napkin__half--bottom">
+        <div class="napkin__tile napkin__tile--bl"><i class="napkin__face"></i><i class="napkin__back"></i></div>
+        <div class="napkin__flap napkin__flap--br"><i class="napkin__face"></i><i class="napkin__back"></i></div>
+      </div>
+    </div>
+    <div class="stage__hint" id="drag-hint">Drag to turn the table</div>
+  </div>
+
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <img class="hero__still" src="https://images.unsplash.com/photo-1713967529315-57412b088b32?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1713967529315-57412b088b32?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1713967529315-57412b088b32?auto=format&fit=crop&w=1600&q=70 1600w" sizes="100vw" width="1600" height="1067" alt="A long table laid with white linen for a formal dinner" fetchpriority="high">
+    <div class="wrap hero__inner">
+      <h1 id="hero-title" class="hero__title">Event catering in Colombo, laid on one long table</h1>
+      <p class="hero__lead">Weddings, homecomings, office lunches and family days. Watch a table for twenty get set from the ceiling down, course by course, then plan yours.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#plan">Plan your table
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" class="icon"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a class="btn btn--quiet" href="#cloth">Watch it set</a>
+      </div>
+      <p class="hero__note"><span translate="no">Long Linen</span> is a fictional caterer, a Compass Digital portfolio concept.</p>
+    </div>
+  </section>
+
+  <section class="course" id="cloth" data-i="1" aria-labelledby="cloth-title">
+    <div class="wrap"><div class="course__card">
+      <p class="course__name">Before anyone arrives</p>
+      <h2 id="cloth-title">The cloth goes down first</h2>
+      <p>Every event starts with a bare table and a measured cloth, pressed and laid end to end so the runner sits dead centre. From up here you can see whether it is straight.</p>
+      <ul class="course__dishes" data-sample>
+        <li>Linen pressed the day before</li><li>Runner set to the centre line</li><li>Chairs squared to the edge</li>
+      </ul>
+    </div></div>
+    <figure class="course__photo"><img src="https://images.unsplash.com/photo-1713967529315-57412b088b32?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1713967529315-57412b088b32?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1713967529315-57412b088b32?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1067" loading="lazy" alt="A long table laid with white linen for a formal dinner"></figure>
+  </section>
+
+  <section class="course" id="settings" data-i="2" aria-labelledby="settings-title">
+    <div class="wrap"><div class="course__card">
+      <p class="course__name">Laying the places</p>
+      <h2 id="settings-title">Twenty places, one spacing</h2>
+      <p>Charger, plate, fork left, knife right, a folded napkin and one glass, repeated down both sides at the same distance. Candles and greens go along the runner.</p>
+      <ul class="course__dishes" data-sample>
+        <li>Stoneware chargers</li><li>Folded linen napkins</li><li>Candles in low holders</li>
+      </ul>
+    </div></div>
+    <figure class="course__photo"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1067" loading="lazy" alt="Place settings with plates, cutlery and glasses on a dinner table"></figure>
+  </section>
+
+  <section class="course" id="starters" data-i="3" aria-labelledby="starters-title">
+    <div class="wrap"><div class="course__card">
+      <p class="course__name">First course</p>
+      <h2 id="starters-title">Starters arrive on every plate at once</h2>
+      <p>Three small bites per guest, and long boards down the runner for anyone who wants more. The servers move in pairs so one end of the table never waits for the other.</p>
+      <p class="course__label">Sample menu</p>
+      <ul class="course__dishes" data-sample>
+        <li>Fish cutlets with lime</li><li>Vegetable rolls</li><li>Isso wade with onion sambol</li>
+      </ul>
+    </div></div>
+    <figure class="course__photo"><img src="https://images.unsplash.com/photo-1763376385238-ba0211a17505?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1763376385238-ba0211a17505?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1763376385238-ba0211a17505?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1067" loading="lazy" alt="Small plates of starters set out in rows on a table"></figure>
+  </section>
+
+  <section class="course" id="mains" data-i="4" aria-labelledby="mains-title">
+    <div class="wrap"><div class="course__card">
+      <p class="course__name">Main course</p>
+      <h2 id="mains-title">Rice and curry, served down the middle</h2>
+      <p>Starter plates clear, rice lands on every plate and the curries go into bowls along the runner, so the table shares the way a family lunch does.</p>
+      <p class="course__label">Sample menu</p>
+      <ul class="course__dishes" data-sample>
+        <li>Yellow rice</li><li>Chicken curry</li><li>Dhal with tempered onions</li><li>Gotu kola mallum</li>
+      </ul>
+    </div></div>
+    <figure class="course__photo"><img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1067" loading="lazy" alt="A buffet line of silver chafing dishes filled with hot food"></figure>
+  </section>
+
+  <section class="course" id="dessert" data-i="5" aria-labelledby="dessert-title">
+    <div class="wrap"><div class="course__card">
+      <p class="course__name">Last course</p>
+      <h2 id="dessert-title">Dessert and fruit for the long goodbye</h2>
+      <p>Mains go back to the kitchen. Small sweets on each plate, and cut fruit on the runner for the people who stay talking.</p>
+      <p class="course__label">Sample menu</p>
+      <ul class="course__dishes" data-sample>
+        <li>Watalappan</li><li>Cut mango and papaya</li><li>Milk toffee with tea</li>
+      </ul>
+    </div></div>
+    <figure class="course__photo"><img src="https://images.unsplash.com/photo-1774660811169-1174148a4880?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1774660811169-1174148a4880?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1774660811169-1174148a4880?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1067" loading="lazy" alt="Desserts laid out among flowers on an event table"></figure>
+  </section>
+
+  <section class="course" id="lights" data-i="6" aria-labelledby="lights-title">
+    <div class="wrap"><div class="course__card">
+      <p class="course__name">After the last guest</p>
+      <h2 id="lights-title">Lights down, plates empty</h2>
+      <p>Chairs pushed back, napkins on the plates, candles still going. Then the team clears, folds the linen and leaves the hall as it found it.</p>
+      <ul class="course__dishes" data-sample>
+        <li>Clearing by the same team</li><li>Linen taken back for washing</li>
+      </ul>
+    </div></div>
+    <figure class="course__photo"><img src="https://images.unsplash.com/photo-1767441358087-e789114a61c8?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1767441358087-e789114a61c8?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1767441358087-e789114a61c8?auto=format&fit=crop&w=1600&q=70 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1067" loading="lazy" alt="A table with wine glasses and lit candles late in the evening"></figure>
+  </section>
+</div>
+
+<p class="wrap sample-note">Concept menu: the dishes, settings and services above are illustrative sample content for a fictional brand.</p>
+
+<section class="serve" id="serve" aria-labelledby="serve-title">
+  <div class="wrap serve__grid">
+    <div class="serve__copy">
+      <h2 id="serve-title">The people who carry the plates</h2>
+      <p>A catered event is mostly timing. The kitchen plates in batches, servers work the table in pairs, and one person watches the room and calls the next course.</p>
+      <ol class="serve__steps" data-sample>
+        <li><strong>A tasting</strong> with the family or the office before the date</li>
+        <li><strong>Setup</strong> of linen, crockery and serving tables at your venue</li>
+        <li><strong>Service</strong> course by course, plated, buffet or sharing</li>
+        <li><strong>Clear-down</strong> and a hall left as you found it</li>
+      </ol>
+    </div>
+    <div class="serve__photos">
+      <img src="https://images.unsplash.com/photo-1763376360111-3597e5877517?auto=format&fit=crop&w=1200&q=70" srcset="https://images.unsplash.com/photo-1763376360111-3597e5877517?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1763376360111-3597e5877517?auto=format&fit=crop&w=1200&q=70 1200w" sizes="(min-width: 900px) 30vw, 70vw" width="1200" height="1500" loading="lazy" alt="A chef arranging small plates of food before service" class="serve__a">
+      <img src="https://images.unsplash.com/photo-1687369595840-e96a912586f1?auto=format&fit=crop&w=1200&q=70" srcset="https://images.unsplash.com/photo-1687369595840-e96a912586f1?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1687369595840-e96a912586f1?auto=format&fit=crop&w=1200&q=70 1200w" sizes="(min-width: 900px) 24vw, 56vw" width="1200" height="1500" loading="lazy" alt="A gloved hand placing food on a plate" class="serve__b">
+    </div>
+  </div>
+</section>
+
+<section class="tables" id="tables" aria-labelledby="tables-title">
+  <div class="wrap">
+    <h2 id="tables-title">Tables from past events</h2>
+    <p class="tables__lead">Drag along the runner, or tap a photo to look closer.</p>
+    <p class="sample-note">Sample gallery: free stock photographs, not Long Linen events or staff. Credits are in the footer.</p>
+  </div>
+  <div class="runner" id="runner">
+    <ul class="runner__track">
+      <li class="runner__item"><button type="button" class="runner__btn" data-full="https://images.unsplash.com/photo-1641996250159-9d2bbfb483fa?auto=format&fit=crop&w=1600&q=70" data-cap="A wedding reception with black tables and white linens. Photo: Vidit Goswami on Unsplash (sample, not our event).">
+        <img src="https://images.unsplash.com/photo-1641996250159-9d2bbfb483fa?auto=format&fit=crop&w=800&q=70" srcset="https://images.unsplash.com/photo-1641996250159-9d2bbfb483fa?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1641996250159-9d2bbfb483fa?auto=format&fit=crop&w=800&q=70 800w" sizes="(min-width: 900px) 26vw, 70vw" width="800" height="1000" loading="lazy" alt="A wedding reception with black tables and white linens"></button></li>
+      <li class="runner__item"><button type="button" class="runner__btn" data-full="https://images.unsplash.com/photo-1772127822525-7eda37383b9f?auto=format&fit=crop&w=1600&q=70" data-cap="An outdoor reception under a draped canopy with laid tables. Photo: Vidit Goswami on Unsplash (sample, not our event).">
+        <img src="https://images.unsplash.com/photo-1772127822525-7eda37383b9f?auto=format&fit=crop&w=800&q=70" srcset="https://images.unsplash.com/photo-1772127822525-7eda37383b9f?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1772127822525-7eda37383b9f?auto=format&fit=crop&w=800&q=70 800w" sizes="(min-width: 900px) 26vw, 70vw" width="800" height="1000" loading="lazy" alt="An outdoor reception under a draped canopy with laid tables"></button></li>
+      <li class="runner__item"><button type="button" class="runner__btn" data-full="https://images.unsplash.com/photo-1774660811278-3a9710b375cd?auto=format&fit=crop&w=1600&q=70" data-cap="Guests raising a toast along a long table. Photo: Alexander Mass on Unsplash (sample, not our event).">
+        <img src="https://images.unsplash.com/photo-1774660811278-3a9710b375cd?auto=format&fit=crop&w=800&q=70" srcset="https://images.unsplash.com/photo-1774660811278-3a9710b375cd?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1774660811278-3a9710b375cd?auto=format&fit=crop&w=800&q=70 800w" sizes="(min-width: 900px) 26vw, 70vw" width="800" height="1000" loading="lazy" alt="Guests raising a toast along a long table"></button></li>
+      <li class="runner__item"><button type="button" class="runner__btn" data-full="https://images.unsplash.com/photo-1773409414133-9c5d141cb4c5?auto=format&fit=crop&w=1600&q=70" data-cap="Guests serving themselves at a buffet. Photo: Seungmin Yoon on Unsplash (sample, not our event).">
+        <img src="https://images.unsplash.com/photo-1773409414133-9c5d141cb4c5?auto=format&fit=crop&w=800&q=70" srcset="https://images.unsplash.com/photo-1773409414133-9c5d141cb4c5?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1773409414133-9c5d141cb4c5?auto=format&fit=crop&w=800&q=70 800w" sizes="(min-width: 900px) 26vw, 70vw" width="800" height="1000" loading="lazy" alt="Guests serving themselves at a buffet"></button></li>
+      <li class="runner__item"><button type="button" class="runner__btn" data-full="https://images.unsplash.com/photo-1768508951405-10e83c4a2872?auto=format&fit=crop&w=1600&q=70" data-cap="An event hall set with round dining tables. Photo: Filip Rankovic Grobgaard on Unsplash (sample, not our event).">
+        <img src="https://images.unsplash.com/photo-1768508951405-10e83c4a2872?auto=format&fit=crop&w=800&q=70" srcset="https://images.unsplash.com/photo-1768508951405-10e83c4a2872?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1768508951405-10e83c4a2872?auto=format&fit=crop&w=800&q=70 800w" sizes="(min-width: 900px) 26vw, 70vw" width="800" height="1000" loading="lazy" alt="An event hall set with round dining tables"></button></li>
+      <li class="runner__item"><button type="button" class="runner__btn" data-full="https://images.unsplash.com/photo-1759124650320-d629a3d73d9f?auto=format&fit=crop&w=1600&q=70" data-cap="Event tables set with bright flower arrangements. Photo: Michael Kyule on Unsplash (sample, not our event).">
+        <img src="https://images.unsplash.com/photo-1759124650320-d629a3d73d9f?auto=format&fit=crop&w=800&q=70" srcset="https://images.unsplash.com/photo-1759124650320-d629a3d73d9f?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1759124650320-d629a3d73d9f?auto=format&fit=crop&w=800&q=70 800w" sizes="(min-width: 900px) 26vw, 70vw" width="800" height="1000" loading="lazy" alt="Event tables set with bright flower arrangements"></button></li>
+      <li class="runner__item"><button type="button" class="runner__btn" data-full="https://images.unsplash.com/photo-1768508663341-ed48fd1e69d8?auto=format&fit=crop&w=1600&q=70" data-cap="People talking around a buffet table at an event. Photo: Filip Rankovic Grobgaard on Unsplash (sample, not our event).">
+        <img src="https://images.unsplash.com/photo-1768508663341-ed48fd1e69d8?auto=format&fit=crop&w=800&q=70" srcset="https://images.unsplash.com/photo-1768508663341-ed48fd1e69d8?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1768508663341-ed48fd1e69d8?auto=format&fit=crop&w=800&q=70 800w" sizes="(min-width: 900px) 26vw, 70vw" width="800" height="1000" loading="lazy" alt="People talking around a buffet table at an event"></button></li>
+    </ul>
+  </div>
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-cap">
+    <img src="https://images.unsplash.com/photo-1641996250159-9d2bbfb483fa?auto=format&fit=crop&w=1600&q=70" alt="A wedding reception with black tables and white linens" width="1600" height="1067" class="viewer__img" loading="lazy">
+    <p class="viewer__cap" id="viewer-cap"></p>
+    <button type="button" class="viewer__close" aria-label="Close photo">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" class="icon"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </dialog>
+</section>
+
+<section class="plan" id="plan" aria-labelledby="plan-title">
+  <div class="wrap">
+    <h2 id="plan-title">Plan your table</h2>
+    <p class="plan__lead">Slide the guest count and watch the table grow. Tell us the kind of event and the food in your own words, and we will reply with ideas. This is a request, not a booking, and nothing is paid here.</p>
+  </div>
+  <div class="wrap plan__grid">
+    <div class="plan__floor" aria-hidden="true">
+      <div class="plan__room" id="plan-room"></div>
+      <p class="plan__count" id="plan-count">60 guests · 2 long tables</p>
+    </div>
+
+    <form class="planner" id="planner" novalidate>
+      <div class="field field--range">
+        <label for="guests">How many guests</label>
+        <div class="range">
+          <input type="range" id="guests" name="guests" min="10" max="300" step="5" value="60" aria-describedby="guests-out">
+          <output id="guests-out" for="guests">60</output>
+        </div>
+      </div>
+
+      <fieldset class="field">
+        <legend>What is the event</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="event" value="Wedding" checked><span>Wedding</span></label>
+          <label class="chip"><input type="radio" name="event" value="Homecoming"><span>Homecoming</span></label>
+          <label class="chip"><input type="radio" name="event" value="Birthday"><span>Birthday</span></label>
+          <label class="chip"><input type="radio" name="event" value="Office lunch"><span>Office lunch</span></label>
+          <label class="chip"><input type="radio" name="event" value="Family gathering"><span>Family gathering</span></label>
+          <label class="chip"><input type="radio" name="event" value="Other event"><span>Something else</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>How should it be served</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="style" value="Seated and plated" checked><span>Seated, plated</span></label>
+          <label class="chip"><input type="radio" name="style" value="Buffet"><span>Buffet</span></label>
+          <label class="chip"><input type="radio" name="style" value="Sharing bowls on the table"><span>Sharing bowls</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="food">The food, in your words</label>
+        <textarea id="food" name="food" rows="3" placeholder="Rice and curry for lunch, a vegetarian side, short eats with tea…"></textarea>
+        <div class="words" aria-label="Add a few words">
+          <button type="button" class="word" data-word="Sri Lankan rice and curry">+ rice and curry</button>
+          <button type="button" class="word" data-word="short eats">+ short eats</button>
+          <button type="button" class="word" data-word="vegetarian dishes">+ vegetarian</button>
+          <button type="button" class="word" data-word="seafood">+ seafood</button>
+          <button type="button" class="word" data-word="Western mains">+ Western</button>
+          <button type="button" class="word" data-word="desserts and fruit">+ desserts</button>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required aria-describedby="date-err">
+          <p class="err" id="date-err" hidden>Pick the date of your event</p>
+        </div>
+        <fieldset class="field">
+          <legend>Meal</legend>
+          <div class="chips chips--tight">
+            <label class="chip"><input type="radio" name="meal" value="Lunch" checked><span>Lunch</span></label>
+            <label class="chip"><input type="radio" name="meal" value="Tea"><span>Tea</span></label>
+            <label class="chip"><input type="radio" name="meal" value="Dinner"><span>Dinner</span></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="field">
+        <label for="venue">Venue or area</label>
+        <input type="text" id="venue" name="venue" autocomplete="off" placeholder="A hall in Nugegoda, our garden in Kandana…">
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-err">
+          <p class="err" id="name-err" hidden>Tell us what to call you</p>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required aria-describedby="phone-err" placeholder="07X XXX XXXX…">
+          <p class="err" id="phone-err" hidden>Add a number we can call back</p>
+        </div>
+      </div>
+
+      <div class="placecard" id="placecard">
+        <div class="placecard__fold" aria-hidden="true"></div>
+        <div class="placecard__face">
+          <p class="placecard__title" id="pc-title">A table for 60</p>
+          <p class="placecard__line" id="pc-line">Wedding · Seated, plated · Lunch</p>
+          <p class="placecard__food" id="pc-food">Food to talk about</p>
+          <p class="placecard__fine">Request only. Nothing is booked or paid until we talk.</p>
+        </div>
+      </div>
+
+      <div class="send">
+        <button type="submit" class="btn btn--primary" data-via="whatsapp">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" class="icon"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+          Send on WhatsApp</button>
+        <button type="submit" class="btn btn--quiet" data-via="email">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" class="icon"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+          Send by email</button>
+      </div>
+      <p class="status" id="plan-status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact__grid">
+    <h2 id="contact-title">Talk to us about a date</h2>
+    <ul class="contact__list">
+      <li><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" class="icon"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+        <a href="https://wa.me/94763651998" data-contact="whatsapp">WhatsApp +94 76 365 1998</a></li>
+      <li><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" class="icon"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+        <a href="mailto:info@compassdigital.space" data-contact="email">info@compassdigital.space</a></li>
+      <li><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" class="icon"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+        <span data-contact="address">Colombo, Sri Lanka</span></li>
+    </ul>
+    <p class="contact__note">These are Compass Digital's contact details. Messages reach the studio that built this concept.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <p class="foot__brand" translate="no">Long Linen</p>
+    <p><span translate="no">Long Linen</span> is a fictional brand made by Compass Digital as a portfolio concept. It is not a real caterer, and no event, menu or price on this page is real.</p>
+    <p class="foot__credits">Photographs from Unsplash under the Unsplash License: Richard Sosa, Ibrahim Boran, Filipp Romanovski, Saile Ilyas, Alexander Mass, Lilian Do Khac, Gastro Editorial, Vidit Goswami, Seungmin Yoon, Filip Rankovic Grobgaard, Michael Kyule. Stock photos, not Long Linen staff, food or events.</p>
+    <p>Design and build: <a href="https://compassdigital.space">Compass Digital</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "compass-catering",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Long Linen: a Compass Digital concept landing page for an event caterer. Static site, no build step.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}
