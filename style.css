@@ -181,7 +181,7 @@ button { cursor: pointer; touch-action: manipulation; }
 .plan h2 { font-size: clamp(2.3rem, 4.6vw, 3.8rem); }
 .plan__lead { margin-top: 1rem; color: var(--text-2); max-width: 40rem; }
 .plan__grid { margin-top: 2.5rem; display: grid; gap: 2rem; align-items: start; }
-@media (min-width: 1000px) { .plan__grid { grid-template-columns: 1.05fr 1fr; gap: 3rem; } .plan__floor { position: sticky; top: calc(var(--head-h) + 2rem); } }
+@media (min-width: 1000px) { .plan__grid { grid-template-columns: 1.05fr 1fr; gap: 3rem; } .plan__grid .plan__floor { position: sticky; top: calc(var(--head-h) + 2rem); } }
 .plan__floor { background: var(--raised); border: 1px solid var(--hair); border-radius: var(--r-panel); height: 26rem; perspective: 900px; display: grid; place-items: center; overflow: hidden; position: relative; padding: 2rem 1rem 3.5rem; }
 .plan__room { transform: rotateX(54deg) rotateZ(-14deg); transform-style: preserve-3d; display: grid; gap: 64px; justify-items: center; transition: transform .6s var(--ease); }
 .plan__table { position: relative; height: 46px; background: var(--linen); border-radius: 4px; box-shadow: 0 18px 22px rgba(0,0,0,.45); transition: width .45s var(--ease); }

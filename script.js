@@ -160,7 +160,7 @@ function setupPlanner() {
     paint();
   }));
 
-  const required = [['name', 'name-err'], ['phone', 'phone-err'], ['date', 'date-err']];
+  const required = [['date', 'date-err'], ['name', 'name-err'], ['phone', 'phone-err']];
   const check = () => {
     let first = null;
     for (const [n, e] of required) {
